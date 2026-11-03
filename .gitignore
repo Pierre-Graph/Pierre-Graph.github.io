@@ -1,0 +1,6 @@
+# Fichiers cachés créés par macOS et par le SSD : inutiles en ligne
+.DS_Store
+._*
+.Trashes
+.Spotlight-V100
+.fseventsd

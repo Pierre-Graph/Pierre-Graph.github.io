@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Rond noir ; blanc quand le navigateur est en mode sombre, pour rester visible dans l'onglet -->
+  <style>circle { fill: #000; } @media (prefers-color-scheme: dark) { circle { fill: #fff; } }</style>
+  <circle cx="50" cy="50" r="36"/>
+</svg>

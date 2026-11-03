@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bactériologie — Pierre Thuel-Chassaigne</title>
+  <meta name="description" content="Bactériologie : expérimentation typographique en laboratoire pour le concours d’affiche du Musée de l’Imprimerie de Nantes.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tout ce qui est dans .project-page s'affiche aussi par-dessus la homepage
+       quand on clique sur le projet (voir script.js) -->
+  <div class="project-page" id="haut">
+
+    <nav class="topbar">
+      <a href="index.html" data-close>Pierre Thuel-Chassaigne</a>
+      <a href="about.html">About</a>
+      <a href="mailto:pierretc633@gmail.com">Contact</a>
+    </nav>
+
+    <header class="project-header">
+      <div class="project-header__title">
+        <h1>BACTÉRIOLOGIE</h1>
+        <p>Expérimentation typographique en laboratoire&nbsp;—&nbsp;2026</p>
+        <p class="category">Projet personnel</p>
+      </div>
+      <p class="project-header__subtitle">Concours d’affiche du Musée de l’Imprimerie de Nantes</p>
+      <p class="project-header__text">Dans le cadre de notre participation au concours d’affiches du Musée de l’Imprimerie de Nantes, autour du thème «&nbsp;Typographie et poésie du vivant&nbsp;», nous avons exploré une approche expérimentale de la création typographique. Inspirés par l’arrivée des beaux jours, nous avons cherché à créer une image typographique évolutive à partir du développement de moisissures. En faisant varier le temps d’incubation de différentes boîtes de Pétri, nous avons observé l’évolution des formes et des textures afin de composer notre proposition d’affiche.</p>
+    </header>
+
+    <div class="gallery" style="--gallery-top: 101px">
+      <img class="gallery__full" src="images/bacterie/1.jpg" width="2400" height="1254" alt="Bactériologie, vue d’ensemble du projet">
+
+      <!-- Défilement automatique : les images changent d'un coup, sans glissement
+           (rythme réglable avec data-interval, en millisecondes) -->
+      <div class="flipbook gallery__full" data-interval="400" role="img" aria-label="Boîtes de Pétri photographiées à différents temps d’incubation">
+        <img src="images/bacterie/2-0.jpg" width="2000" height="2000" alt="">
+        <img src="images/bacterie/2-1.jpg" width="2000" height="2000" alt="">
+        <img src="images/bacterie/2-2.jpg" width="2000" height="2000" alt="">
+        <img src="images/bacterie/2-3.jpg" width="2000" height="2000" alt="">
+        <img src="images/bacterie/2-4.jpg" width="2000" height="2000" alt="">
+        <img src="images/bacterie/2-5.jpg" width="2000" height="2000" alt="">
+        <img src="images/bacterie/2-6.jpg" width="2000" height="2000" alt="">
+        <img src="images/bacterie/2-7.jpg" width="2000" height="2000" alt="">
+      </div>
+
+      <img class="gallery__full" src="images/bacterie/3.jpg" width="2400" height="1361" alt="Bactériologie, composition typographique" loading="lazy">
+
+      <img src="images/bacterie/4.jpg" width="1400" height="1980" alt="Proposition d’affiche Bactériologie" loading="lazy">
+      <img src="images/bacterie/5.jpg" width="1400" height="1980" alt="Proposition d’affiche Bactériologie, variante" loading="lazy">
+    </div>
+
+    <a class="go-up" href="#haut">GO UP</a>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

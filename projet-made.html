@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet MADE — Pierre Thuel-Chassaigne</title>
+  <meta name="description" content="Projet MADE, superposition graphique quantique : identité graphique interactive pour La Nuit du Quantique.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tout ce qui est dans .project-page s'affiche aussi par-dessus la homepage
+       quand on clique sur le projet (voir script.js) -->
+  <div class="project-page" id="haut">
+
+    <nav class="topbar">
+      <a href="index.html" data-close>Pierre Thuel-Chassaigne</a>
+      <a href="about.html">About</a>
+      <a href="mailto:pierretc633@gmail.com">Contact</a>
+    </nav>
+
+    <header class="project-header">
+      <div class="project-header__title">
+        <h1>PROJET MADE</h1>
+        <p>Superposition graphique quantique&nbsp;—&nbsp;2026</p>
+        <p class="category">Projet de fin d’études</p>
+      </div>
+      <p class="project-header__subtitle">Conception graphique d’une identité graphique interactive pour la nuit du quantique.</p>
+      <div class="project-header__text">
+        <p>Le projet MADE constitue le projet de fin d’études du DN MADE. Il s’inscrit dans la continuité de la rédaction du mémoire MADE, qui portait, dans mon cas, sur la vulgarisation et la matérialisation graphique de la physique quantique.</p>
+        <p>Afin d’ancrer mon projet dans une démarche concrète, je me suis rapproché de la Société Française de Physique pour travailler sur l’identité graphique de l’événement La Nuit du Quantique. Dans ce cadre, j’ai conçu un logiciel permettant de générer des déclinaisons graphiques au format SVG autour d’un effet que je nomme «&nbsp;superposition quantique&nbsp;». Celui-ci s’inspire de l’un des principes fondamentaux de la physique quantique, selon lequel une particule peut se trouver dans plusieurs états simultanément.</p>
+      </div>
+    </header>
+
+    <div class="gallery" style="--gallery-top: 88px">
+      <!-- Ruban de points : l'effet du logiciel, chaque point se dédouble
+           et sa copie s'écarte de la souris (voir « Superposition quantique » dans script.js) -->
+      <canvas class="quantum gallery__full" data-cols="18" data-rows="5" role="img" aria-label="Grille de points qui se dédoublent au passage de la souris"></canvas>
+
+      <img class="gallery__full gallery__gap" src="images/made/1.jpg" width="2400" height="1478" alt="Le logiciel Superposition quantique : une grille de points verts et blancs dédoublés" loading="lazy">
+
+      <video src="images/made/2.mp4" width="982" height="1394" autoplay muted loop playsinline></video>
+      <img src="images/made/3.jpg" width="1400" height="1980" alt="Affiche de La Nuit du Quantique, points blancs sur fond vert" loading="lazy">
+
+      <img src="images/made/4.jpg" width="1400" height="1867" alt="L’affiche imprimée de La Nuit du Quantique tenue à bout de bras" loading="lazy">
+      <img src="images/made/5.jpg" width="1400" height="1866" alt="L’affiche imprimée de La Nuit du Quantique dans la lumière" loading="lazy">
+    </div>
+
+    <a class="go-up" href="#haut">GO UP</a>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

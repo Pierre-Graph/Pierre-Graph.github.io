@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exposition — Pierre Thuel-Chassaigne</title>
+  <meta name="description" content="Exposition collaborative : une affiche par mois sur un thème d’actualité, douze affiches A1 qui retracent l’année 2025.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tout ce qui est dans .project-page s'affiche aussi par-dessus la homepage
+       quand on clique sur le projet (voir script.js) -->
+  <div class="project-page" id="haut">
+
+    <nav class="topbar">
+      <a href="index.html" data-close>Pierre Thuel-Chassaigne</a>
+      <a href="about.html">About</a>
+      <a href="mailto:pierretc633@gmail.com">Contact</a>
+    </nav>
+
+    <header class="project-header">
+      <div class="project-header__title">
+        <h1>EXPOSITION</h1>
+        <p>Exposition collaborative, une affiche par mois&nbsp;—&nbsp;2025</p>
+        <p class="category">Projet personnel</p>
+      </div>
+      <p class="project-header__subtitle">Conception graphique d’une affiche libre par mois sur un thème d’actualité du mois</p>
+      <p class="project-header__text">Nous avons mené, sur une année, un projet extrascolaire consistant à concevoir une affiche par mois, en lien avec l’actualité. Imprimées au format A1, ces douze affiches composent une exposition qui retrace l’année 2025. Ce projet a été l’occasion de nombreuses expérimentations graphiques, explorant différentes approches plastiques, typographiques et visuelles au fil des mois.<br>
+      Il s’est ensuite prolongé par une collaboration avec des étudiants en scénographie, autour de la conception de l’exposition et de ses modules de présentation.</p>
+    </header>
+
+    <!-- Les séries d'images (.flipbook) défilent toutes seules, sans glissement
+         (rythme réglable avec data-interval, en millisecondes) -->
+    <!-- data-zoom : un clic sur une image l'ouvre en grand (voir script.js) -->
+    <div class="gallery" style="--gallery-top: 101px" data-zoom>
+      <!-- Bandes noires de chaque côté : voir .video-bandes dans style.css -->
+      <video class="gallery__full video-bandes" src="images/expo/1.mp4" width="800" height="720" autoplay muted loop playsinline></video>
+
+      <div class="flipbook" data-interval="800" role="img" aria-label="Affiches de l’exposition tenues à une fenêtre et devant un mur">
+        <img src="images/expo/2-1.jpg" width="1600" height="1600" alt="">
+        <img src="images/expo/2-2.jpg" width="1600" height="1600" alt="">
+        <img src="images/expo/2-3.jpg" width="1600" height="1600" alt="">
+        <img src="images/expo/2-4.jpg" width="1600" height="1600" alt="">
+      </div>
+      <div class="flipbook" data-interval="800" role="img" aria-label="Affiches de l’exposition tenues devant un mur et un feuillage">
+        <img src="images/expo/3-1.jpg" width="1600" height="1600" alt="" loading="lazy">
+        <img src="images/expo/3-2.jpg" width="1600" height="1600" alt="" loading="lazy">
+        <img src="images/expo/3-3.jpg" width="1600" height="1600" alt="" loading="lazy">
+        <img src="images/expo/3-4.jpg" width="1600" height="1600" alt="" loading="lazy">
+        <img src="images/expo/3-5.jpg" width="1600" height="1600" alt="" loading="lazy">
+      </div>
+
+      <!-- Diaporama : clic à droite = image suivante, clic à gauche = précédente
+           (aspect-ratio = format des photos, pour qu'elles prennent toute la largeur) -->
+      <div class="slider gallery__full" style="aspect-ratio: 4 / 3" tabindex="0" aria-roledescription="diaporama" aria-label="Préparation et montage de l’exposition">
+        <div class="slider__track">
+          <img src="images/expo/4-1.jpg" width="1600" height="1200" alt="Peinture à la bombe bleue d’un module de l’exposition" loading="lazy">
+          <img src="images/expo/4-2.jpg" width="1600" height="1200" alt="Affiches accrochées sur les modules de présentation" loading="lazy">
+          <img src="images/expo/4-3.jpg" width="1600" height="1200" alt="Affiches étalées au sol pendant le montage" loading="lazy">
+        </div>
+      </div>
+
+      <video src="images/expo/5.mp4" width="700" height="700" autoplay muted loop playsinline></video>
+      <video src="images/expo/6.mp4" width="1000" height="1000" autoplay muted loop playsinline></video>
+      <video src="images/expo/7.mp4" width="756" height="774" autoplay muted loop playsinline></video>
+      <video src="images/expo/8.mp4" width="756" height="774" autoplay muted loop playsinline></video>
+
+      <div class="flipbook gallery__full" data-interval="800" role="img" aria-label="Affiche Fête du sport imprimée en magenta, jaune et cyan">
+        <img src="images/expo/9-1.jpg" width="2000" height="1375" alt="" loading="lazy">
+        <img src="images/expo/9-2.jpg" width="2000" height="1375" alt="" loading="lazy">
+        <img src="images/expo/9-3.jpg" width="2000" height="1375" alt="" loading="lazy">
+      </div>
+
+      <img class="gallery__full" src="images/expo/10.jpg" width="2400" height="1600" alt="Traceur dessinant des cercles concentriques sur papier" loading="lazy">
+
+      <video src="images/expo/11.mp4" width="900" height="1600" autoplay muted loop playsinline></video>
+      <video src="images/expo/12.mp4" width="898" height="1600" autoplay muted loop playsinline></video>
+    </div>
+
+    <a class="go-up" href="#haut">GO UP</a>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
